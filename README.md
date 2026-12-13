@@ -23,8 +23,7 @@ scripts/stamp_assets.py（CSS/JS 加版本參數）──► upload-pages-artifa
 ```
 .
 ├── .github/workflows/
-│   ├── update.yml       # 測試 → 抓取 → 加版本參數 → 部署 Pages
-│   └── keepalive.yml    # 每月重新啟用排程，避免 60 天無活動被 GitHub 停用
+│   └── update.yml       # 測試 → 抓取 → 加版本參數 → 部署 Pages
 ├── public/              # 靜態網站（不需 build）
 │   ├── index.html
 │   ├── style.css
